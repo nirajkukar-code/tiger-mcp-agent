@@ -1,0 +1,33 @@
+2026/12/10 00:39:51 INFO server run start
+2026/12/10 00:39:51 INFO server connecting
+2026/12/10 00:39:51 INFO server session connected session_id=""
+Connected to MCP server: tiger 0.30.0
+2026/12/10 00:39:51 INFO session initialized
+21 tools available:
+  - db_extensions_list
+  - db_query
+  - db_schema
+  - feedback
+  - get_context
+  - search_docs
+  - service_create
+  - service_delete
+  - service_fork
+  - service_get
+  - service_list
+  - service_logs
+  - service_metrics_available
+  - service_metrics_details
+  - service_metrics_series
+  - service_rename
+  - service_resize
+  - service_start
+  - service_stop
+  - service_update_password
+  - view_skill
+
+> tools/call service_list
+  authentication required: not logged in. Run 'tiger auth login'
+  (tool reported an error - usually means `tiger auth login` has not been run)
+2026/12/10 00:39:51 INFO server session disconnected session_id=""
+2026/12/10 00:39:51 INFO server session ended
